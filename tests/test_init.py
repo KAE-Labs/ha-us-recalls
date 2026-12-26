@@ -176,6 +176,15 @@ async def test_dismiss_from_repairs(hass, entry, web, hass_client):
     assert not match_issues(hass)
 
 
+async def test_advice_without_instructions(hass, entry, web):
+    """FDA lists carry no instructions, and medicine must not be stopped blindly."""
+    await start(hass, entry)
+    await add_watch(hass, entry, brand="Ballerina Farm", product="tomato relish", category="food")
+    remedy = match_issues(hass)[0].translation_placeholders["remedy"]
+    assert remedy.startswith("Do not eat or use it")
+    assert "doctor or pharmacist before you stop" in remedy
+
+
 async def test_get_matches(hass, entry, web):
     """Scripts can read everything."""
     add_device(hass, entry)

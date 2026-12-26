@@ -88,6 +88,17 @@ def match_issue_id(match: Match) -> str:
     return f"match_{match.key}"
 
 
+def _default_remedy(match: Match) -> str:
+    """Return safe advice for a notice without instructions, as FDA lists have none."""
+    if match.source == "cpsc":
+        return "Stop using it until you have checked the notice."
+    # Stopping a prescribed medicine can be more dangerous than the recall.
+    return (
+        "Do not eat or use it until you have checked the notice. If it is a medicine or "
+        "medical device, ask your doctor or pharmacist before you stop using it."
+    )
+
+
 class RecallCoordinator(DataUpdateCoordinator[RecallData]):
     """Fetch what is due every hour and re-check the household."""
 
@@ -298,7 +309,7 @@ class RecallCoordinator(DataUpdateCoordinator[RecallData]):
                     "date": match.date,
                     "url": match.url,
                     "hazard": _plain(match.hazard) or "See the notice.",
-                    "remedy": _plain(match.remedy) or "See the notice.",
+                    "remedy": _plain(match.remedy) or _default_remedy(match),
                 },
             )
             if match.key not in self._announced:

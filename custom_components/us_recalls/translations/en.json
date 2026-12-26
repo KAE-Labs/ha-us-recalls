@@ -92,7 +92,7 @@
         "step": {
           "confirm": {
             "title": "{item} may be recalled",
-            "description": "**{title}** ({date})\n\n**Hazard:** {hazard}\n\n**What to do:** {remedy}\n\nCheck the model or lot number against the [official notice]({url}) before acting. Submit to dismiss this recall once you have dealt with it or it does not apply."
+            "description": "**{title}** ({date})\n\n**Hazard:** {hazard}\n\n**What to do:** {remedy}\n\nCheck the model or lot number against the [official notice]({url}) to see if yours is affected. Submit to dismiss this recall once you have dealt with it or it does not apply."
           }
         },
         "abort": {
