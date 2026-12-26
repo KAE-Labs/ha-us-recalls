@@ -53,6 +53,9 @@ def levels(item, recalls):
         ("Samsung", "QN65Q80 TV", {}),
         ("LG", "WA50B5100AV", {}),
         ("Peloton", "Something", {}),
+        # "Sold Exclusively on Amazon.com by Anker" is about Anker speakers.
+        ("Amazon", "Speaker Group", {}),
+        ("Anker", "Soundcore speaker", {"Anker Soundcore Lith": Level.POSSIBLE}),
     ],
 )
 def test_devices(recalls, manufacturer, model, expected):
@@ -74,6 +77,8 @@ def test_devices(recalls, manufacturer, model, expected):
         ("DeWalt", "miter saw", None, Level.POSSIBLE),
         ("", "cefdinir", Category.DRUG, Level.POSSIBLE),
         ("Oreo", "cookies", Category.FOOD, None),
+        ("Amazon", "speaker", None, None),
+        ("Amazon", "desk chair", None, Level.POSSIBLE),
     ],
 )
 def test_watchlist(recalls, brand, product, category, expected):

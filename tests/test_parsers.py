@@ -12,6 +12,7 @@ from custom_components.us_recalls.parsers import (
     parse_fda_rss,
     parse_fda_table,
     parse_openfda,
+    without_seller,
 )
 
 from .conftest import load
@@ -59,6 +60,35 @@ def test_changed_format_is_an_error(parser, raw):
     """Garbage must not look like "no recalls"."""
     with pytest.raises(ParseError):
         parser(raw)
+
+
+@pytest.mark.parametrize(
+    ("title", "gone", "kept"),
+    [
+        ("Speakers Recalled; Sold Exclusively on Amazon.com by Anker", "Amazon", "Anker"),
+        ("Dressers Recalled; Sold on Amazon by Timechee", "Amazon", "Timechee"),
+        ("Sakar Recalls Bottles; Sold Exclusively at Target", "Target", "Sakar"),
+        ("Loungers Recalled; Exclusively on Amazon.com by Yoocaa Direct", "Amazon", "Yoocaa"),
+        ("Chargers Recalled; Sold by Charmast Exclusively on Amazon.com", "Amazon", "Charmast"),
+        ("Coolers Recalled; Imported by California Innovations and Sold at Costco", "Costco",
+         "California"),
+        ("Toys Recalled; Sold Exclusively on Temu.com through Outad", "Temu", "Outad"),
+        ("Chairs Sold at Target Recalled by Acme", "Target", "Acme"),
+    ],
+)
+def test_shop_is_not_the_brand(title, gone, kept):
+    """The shop goes, the company stays."""
+    assert gone not in without_seller(title)
+    assert kept in without_seller(title)
+
+
+def test_titles_without_a_shop_are_untouched():
+    """A shop that recalls its own product is the brand."""
+    for title in (
+        "Amazon Recalls Amazon Basics Chairs sold with Cushions Due to Fall Hazard",
+        "Smoke Detectors Recalled; Sold Exclusively by Vivint",
+    ):
+        assert without_seller(title) == title
 
 
 def test_unsafe_links_are_replaced():

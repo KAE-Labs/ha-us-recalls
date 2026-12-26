@@ -26,6 +26,13 @@ MERGE_WINDOW_DAYS = 60
 _TAG = re.compile(r"<[^>]+>")
 _SPACE = re.compile(r"\s+")
 _PET = re.compile(r"\b(?:pets?|dogs?|cats?|puppy|puppies|kittens?|canine|feline)\b", re.IGNORECASE)
+# "; Sold Exclusively on Amazon.com by Anker" names a shop, then the company.
+# "Sold by Vivint" may name either, so it stays: a stray possible match beats a missed recall.
+_SELLER = re.compile(
+    r"\b(?:(?:sold|available)(?:\s+(?:exclusively|only|online))*|exclusively)"
+    r"\s+(?:on|at|through|from|via)\s+.+?(?=\s+(?:by|through)\s|\s+due\s+to\s|[;:(]|$)",
+    re.IGNORECASE,
+)
 _FDA_CATEGORIES = {
     "food & beverages": Category.FOOD,
     "drugs": Category.DRUG,
@@ -45,6 +52,11 @@ def clean(value: Any) -> str:
     """Strip markup, entities and repeated whitespace."""
     text = html.unescape(html.unescape(str(value or "")))
     return _SPACE.sub(" ", _TAG.sub(" ", text)).strip()
+
+
+def without_seller(title: str) -> str:
+    """Drop the shop from a recall title, so it is not taken for the brand."""
+    return _SELLER.sub(" ", title)
 
 
 def _load(raw: bytes) -> Any:
@@ -81,7 +93,7 @@ def parse_cpsc(raw: bytes, *, allow_empty: bool = False) -> dict[str, Recall]:
             products = row.get("Products")
             subject = " ".join(
                 (
-                    title,
+                    without_seller(title),
                     _names(products),
                     _names(products, "Type"),
                     _names(row.get("Manufacturers")),
@@ -102,6 +114,7 @@ def parse_cpsc(raw: bytes, *, allow_empty: bool = False) -> dict[str, Recall]:
             subject=subject,
             text=" ".join(
                 (
+                    title,
                     subject,
                     clean(row.get("Description")),
                     _names(products, "Model"),

@@ -391,5 +391,140 @@
     "Option": "New Instructions"
    }
   ]
+ },
+ {
+  "RecallID": 10099,
+  "RecallNumber": "25056",
+  "RecallDate": "2024-12-05T00:00:00",
+  "Description": "This recall involves the lithium-ion battery packs in Anker Soundcore Bluetooth Speakers sold exclusively on Amazon in 2023. Only lithium-ion battery packs in Anker Soundcore Bluetooth Speakers with models A3102016, A3302011 and A3302031 are included in this recall. The recalled speakers can be identified by the unit's \"SN Code\" which is visible on the underside of the Bluetooth Speakers. Consumers can type in the \"SN Code\" on Anker's website https://www.anker.com/product-recalls to see if their product is recalled. Anker and Amazon have contacted all known purchasers.",
+  "URL": "https://www.cpsc.gov/Recalls/2025/Anker-Soundcore-Lithium-Ion-Battery-Powered-Bluetooth-Speakers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-Anker-Innovations",
+  "Title": "Anker Soundcore Lithium-Ion Battery Powered Bluetooth Speakers Recalled Due to Fire Hazard; Sold Exclusively on Amazon.com by Anker Innovations",
+  "ConsumerContact": "Anker at 800-988-7973 from 9 a.m. to 5 p.m. PT Monday through Friday, email at support@anker.com, or online at https://support.anker.com/s/emailcontactus. A Live Chat function is also available at https://support.anker.com/s/contact-us, or go to https://www.anker.com/product-recalls or at www.anker.com and click on \"Product Recalls\" at the bottom of the page for more information.",
+  "LastPublishDate": "2024-12-05T00:00:00",
+  "Products": [
+   {
+    "Name": "Anker Soundcore (A3102) and PowerConf Bluetooth (A3302) Speakers",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 69,000 (In addition, about 9,764 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "The firm has received 33 reports of incidents involving the lithium-ion batteries in the speakers overheating, some of those involve incidents of smoking and small fires, including one minor burn injury in connection with an overheating unit."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Exclusively online at Amazon.com from March 2023 through October 2023 for between $28 and $130.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Anker Innovations Limited, of Hong Kong",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lithium-ion batteries in the recalled A3102 Anker Soundcore (black) and A3302 PowerConf S3 Bluetooth Speakers can overheat, posing a fire hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop using the recalled speakers, and ensure they are powered off and are not connected to any external power source or charger. Visit Anker at https://support.anker.com/s/emailcontactus to verify the speaker's SN code and to fill out product recall information. Anker Innovations Limited will provide further instructions on how to obtain a replacement speaker free of charge. Because of the lithium-ion batteries, consumers should dispose of the speaker in accordance with local and state regulations and not in the trash."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ {
+  "RecallID": 9436,
+  "RecallNumber": "23704",
+  "RecallDate": "2022-10-27T00:00:00",
+  "Description": "This recall involves the Amazon Basics Executive Desk Chair. The upholstered swivel chair was sold in black, brown and white and has padded armrests and five legs with rolling casters. The chair can be adjusted for seat height and backrest tilt. Only chairs that have a horizontal plastic piece on the bottom of the caster bracket are included in this recall.",
+  "URL": "https://www.cpsc.gov/Recalls/2023/Amazon-Recalls-Amazon-Basics-Desk-Chairs-Due-to-Fall-and-Injury-Hazards-Recall-Alert",
+  "Title": "Amazon Recalls Amazon Basics Desk Chairs Due to Fall and Injury Hazards (Recall Alert)",
+  "ConsumerContact": "Amazon toll-free at 888-871-7108 from 8 a.m. to 5 p.m. ET Monday through Friday, or online at https://www.amazonexecutivechairrecall.expertinquiry.com/ for more information.",
+  "LastPublishDate": "2022-10-27T00:00:00",
+  "Products": [
+   {
+    "Name": "Amazon Basics Executive Desk Chairs",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 11,400"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "Amazon has received 13 reports of chair leg bases breaking, including one report of a minor shoulder injury."
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Global Furniture (Zhejiang) Co. Ltd., of China",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Online at Amazon.com from September 2021 through April 2022 for between $103 and $170.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Amazon.com Services LLC, of Seattle, Washington",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The chairs' leg base can break, posing fall and injury hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop using the recalled chairs and contact Amazon for instructions on how to dispose of the chairs for a full refund. Consumers will be asked to upload a photo of the chair's leg base and certify disposal of the chair. Upon receipt of the photo and certification of disposal, consumers will be issued a full refund to a valid payment method in the consumer's Amazon wallet or an Amazon gift card. Amazon is contacting all known purchasers directly."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Refund"
+   }
+  ]
  }
 ]
