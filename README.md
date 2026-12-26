@@ -1,3 +1,5 @@
+![US Recalls: Home Assistant tells you when something you own is recalled.](https://raw.githubusercontent.com/KAE-Labs/ha-us-recalls/main/images/banner.png)
+
 # US Recalls for Home Assistant
 
 Tells you when something you own, eat or take is recalled in the United States. It compares the devices already in Home Assistant, plus a watchlist you write, with recalls from the Consumer Product Safety Commission (CPSC) and the Food and Drug Administration (FDA).
