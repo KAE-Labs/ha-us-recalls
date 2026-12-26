@@ -6,11 +6,13 @@ Tells you when something you own, eat or take is recalled in the United States. 
 - Matching happens inside Home Assistant. Your devices and watchlist are never sent anywhere.
 - If an agency's data cannot be read, the main sensor says *unknown*, not "all clear".
 
+> **Beta.** Matching is new and will sometimes be wrong. Please [report wrong or missed matches](https://github.com/KAE-Labs/ha-us-recalls/issues) with the brand, the model and the recall link.
+
 > This is an independent project. It is not run or endorsed by the CPSC, the FDA or any government agency. It can miss recalls. Always check the official notice, including model and lot numbers, before acting.
 
 ## Install
 
-1. In HACS (called **Marketplace** from Home Assistant 2026.11), add `https://github.com/kaylaehman/ha-us-recalls` as a custom repository of type **Integration**.
+1. In HACS (called **Marketplace** from Home Assistant 2026.11), add `https://github.com/KAE-Labs/ha-us-recalls` as a custom repository of type **Integration**.
 2. Download **US Recalls** and restart Home Assistant.
 3. Go to **Settings > Devices & services > Add integration** and choose **US Recalls**.
 

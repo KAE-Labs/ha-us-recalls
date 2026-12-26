@@ -4,10 +4,10 @@
   "codeowners": ["@kaylaehman"],
   "config_flow": true,
   "dependencies": ["repairs"],
-  "documentation": "https://github.com/kaylaehman/ha-us-recalls",
+  "documentation": "https://github.com/KAE-Labs/ha-us-recalls",
   "integration_type": "service",
   "iot_class": "cloud_polling",
-  "issue_tracker": "https://github.com/kaylaehman/ha-us-recalls/issues",
+  "issue_tracker": "https://github.com/KAE-Labs/ha-us-recalls/issues",
   "requirements": [],
   "single_config_entry": true,
   "version": "0.1.1"
