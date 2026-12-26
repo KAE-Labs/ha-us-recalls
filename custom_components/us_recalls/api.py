@@ -10,6 +10,7 @@ from yarl import URL
 
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
+from homeassistant.util import dt as dt_util
 
 from .const import HISTORY_YEARS, OPENFDA_DAYS
 from .models import Category, Recall
@@ -76,7 +77,10 @@ class RecallClient:
 
     async def fda_table(self) -> dict[str, Recall]:
         """Return the notices listed on the FDA recalls page."""
-        return await self._parse(parse_fda_table, await self._get(URL(FDA_TABLE_URL)))
+        # Without a changing query, FDA's cache can answer with a copy that is days old.
+        # Changing it hourly lets installations share a fresh copy.
+        url = URL(FDA_TABLE_URL).with_query(_=dt_util.utcnow().strftime("%Y%m%d%H"))
+        return await self._parse(parse_fda_table, await self._get(url))
 
     async def fda_rss(self) -> dict[str, Recall]:
         """Return the newest FDA notices."""

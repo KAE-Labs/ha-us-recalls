@@ -238,6 +238,15 @@ async def test_polling_is_gentle(hass, entry, web, freezer):
     assert any("LastPublishDateStart=2026-11-25" in url for url in web.requests)
 
 
+async def test_fda_page_is_not_a_stale_copy(hass, entry, web, freezer):
+    """FDA's cache serves old copies unless the address changes."""
+    await start(hass, entry)
+    await tick(hass, freezer, hours=12)
+    urls = [url for url in web.requests if "recalls-market-withdrawals.json" in url]
+    assert len(urls) == len(set(urls)) == 2
+    assert urls[0].endswith("?_=2026122512")
+
+
 async def test_setup_flow(hass, web):
     """One click."""
     flow = await hass.config_entries.flow.async_init(DOMAIN, context={"source": SOURCE_USER})
