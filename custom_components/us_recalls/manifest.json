@@ -1,0 +1,14 @@
+{
+  "domain": "us_recalls",
+  "name": "US Recalls",
+  "codeowners": ["@kaylaehman"],
+  "config_flow": true,
+  "dependencies": ["repairs"],
+  "documentation": "https://github.com/kaylaehman/ha-us-recalls",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/kaylaehman/ha-us-recalls/issues",
+  "requirements": [],
+  "single_config_entry": true,
+  "version": "0.1.0"
+}

@@ -1,0 +1,189 @@
+{
+ "meta": {
+  "disclaimer": "Do not rely on openFDA to make decisions regarding medical care. While we make every effort to ensure that data is accurate, you should assume all results are unvalidated. We may limit or otherwise restrict your access to the API in line with our Terms of Service.",
+  "terms": "https://open.fda.gov/terms/",
+  "license": "https://open.fda.gov/license/",
+  "last_updated": "2026-12-16",
+  "results": {
+   "skip": 0,
+   "limit": 1000,
+   "total": 3
+  }
+ },
+ "results": [
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {},
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0225-2027",
+   "product_description": "Cefdinir 300MG, capsules, 20-count bottle (NDC 67296-1216-2), Rx only, Manufactured by: Rising Health LLC, Saddlebrook NJ, 07663; Distributed by: Redpharm Drug, Eden Prairie, MN 55344.",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot N24131X1 (Exp. 11/30/2026)",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA210220"
+    ],
+    "brand_name": [
+     "CEFDINIR"
+    ],
+    "generic_name": [
+     "CEFDINIR"
+    ],
+    "manufacturer_name": [
+     "Northwind Health Company, LLC"
+    ],
+    "product_ndc": [
+     "82868-059"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFDINIR"
+    ],
+    "rxcui": [
+     "200346"
+    ],
+    "spl_id": [
+     "56326225-d131-7e42-e063-6294a90abd06"
+    ],
+    "spl_set_id": [
+     "1d0d50ba-8c2b-855c-e063-6394a90a5c7d"
+    ],
+    "package_ndc": [
+     "82868-059-20"
+    ],
+    "original_packager_product_ndc": [
+     "67877-543"
+    ],
+    "nui": [
+     "N0000175488",
+     "M0003827"
+    ],
+    "pharm_class_epc": [
+     "Cephalosporin Antibacterial [EPC]"
+    ],
+    "pharm_class_cs": [
+     "Cephalosporins [CS]"
+    ],
+    "unii": [
+     "CI0FAO63WC"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0213-2027",
+   "product_description": "Cefdinir, 300 mg capsules, 20 count, Rx only, Manufactured by: Alkem Laboratories Ltd, Mumbai, India; Distributed by: Northwind Pharmaceuticals, Indianapolis, IN; NDC: 82868-059-20",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot: E122042507, Exp Date: 11/30/2026",
+   "more_code_info": ""
+  },
+  {
+   "status": "Ongoing",
+   "city": "Lexington",
+   "state": "NE",
+   "country": "United States",
+   "classification": "Class II",
+   "openfda": {
+    "application_number": [
+     "ANDA065282"
+    ],
+    "brand_name": [
+     "CEFADROXIL"
+    ],
+    "generic_name": [
+     "CEFADROXIL"
+    ],
+    "manufacturer_name": [
+     "Redpharm Drug"
+    ],
+    "product_ndc": [
+     "67296-2199"
+    ],
+    "product_type": [
+     "HUMAN PRESCRIPTION DRUG"
+    ],
+    "route": [
+     "ORAL"
+    ],
+    "substance_name": [
+     "CEFADROXIL"
+    ],
+    "rxcui": [
+     "309049"
+    ],
+    "spl_id": [
+     "45ac01b1-b5b8-6fc1-e063-6394a90a271a"
+    ],
+    "spl_set_id": [
+     "45ac01b1-b5b7-6fc1-e063-6394a90a271a"
+    ],
+    "package_ndc": [
+     "67296-2199-1"
+    ],
+    "original_packager_product_ndc": [
+     "0093-3196"
+    ],
+    "unii": [
+     "280111G160"
+    ]
+   },
+   "product_type": "Drugs",
+   "event_id": "100335",
+   "recalling_firm": "EPM Packaging, Inc.",
+   "address_1": "210 E 4th St",
+   "address_2": "",
+   "postal_code": "68850-2105",
+   "voluntary_mandated": "Voluntary: Firm initiated",
+   "initial_firm_notification": "Telephone",
+   "distribution_pattern": "US Nationwide",
+   "recall_number": "D-0216-2027",
+   "product_description": "Cefadroxil, 500 mg capsules, 14 count bottle, Rx only, Manufactured By: Teva Pharmaceuticals Inc. North Wales, PA; Distributed by: Redpharm Drug INC, Eden Prairie, MN. (NDC 67296-2199-1)",
+   "product_quantity": "",
+   "reason_for_recall": "CGMP Deviations",
+   "recall_initiation_date": "20261110",
+   "center_classification_date": "20261209",
+   "report_date": "20261216",
+   "code_info": "Lot 076106X1 (Exp. 08/31/2027); Lot 076106X4 (Exp. 08/31/2027); Lot 076106X2 (Exp. 08/31/2027); Lot 076106X3 (Exp. 08/31/2027)",
+   "more_code_info": ""
+  }
+ ]
+}

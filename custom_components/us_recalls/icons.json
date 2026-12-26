@@ -1,0 +1,13 @@
+{
+  "entity": {
+    "sensor": {
+      "likely_matches": { "default": "mdi:alert-octagon" },
+      "possible_matches": { "default": "mdi:help-circle-outline" }
+    }
+  },
+  "services": {
+    "dismiss": { "service": "mdi:check" },
+    "restore": { "service": "mdi:undo" },
+    "get_matches": { "service": "mdi:format-list-bulleted" }
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "US Recalls",
+        "description": "Checks your Home Assistant devices, and any products you add, against US recalls from the CPSC and the FDA. No account is needed and your device list never leaves Home Assistant."
+      }
+    },
+    "abort": {
+      "single_instance_allowed": "Already configured. Only a single configuration is possible."
+    }
+  },
+  "config_subentries": {
+    "watch": {
+      "entry_type": "Watched product",
+      "initiate_flow": {
+        "user": "Add watched product",
+        "reconfigure": "Edit watched product"
+      },
+      "step": {
+        "user": {
+          "title": "Watch a product",
+          "description": "Fill in a brand, a product or both. With only a brand, every recall of that brand is listed as a possible match.",
+          "data": {
+            "brand": "Brand",
+            "product": "Product or model",
+            "category": "Category"
+          },
+          "data_description": {
+            "brand": "As printed on the package, for example DeWalt.",
+            "product": "Add the model number if there is one: that is what turns a possible match into an alert. For food and medicine, use a word or two, such as tomato relish."
+          }
+        },
+        "reconfigure": {
+          "title": "Edit watched product",
+          "data": {
+            "brand": "Brand",
+            "product": "Product or model",
+            "category": "Category"
+          },
+          "data_description": {
+            "brand": "As printed on the package, for example DeWalt.",
+            "product": "Add the model number if there is one: that is what turns a possible match into an alert. For food and medicine, use a word or two, such as tomato relish."
+          }
+        }
+      },
+      "error": {
+        "nothing_to_match": "Enter a brand, or a more specific product."
+      },
+      "abort": {
+        "reconfigure_successful": "The watched product was updated."
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "recall_active": {
+        "name": "Recall active"
+      }
+    },
+    "sensor": {
+      "likely_matches": {
+        "name": "Likely matches",
+        "unit_of_measurement": "recalls"
+      },
+      "possible_matches": {
+        "name": "Possible matches",
+        "unit_of_measurement": "recalls"
+      },
+      "last_checked": {
+        "name": "Last checked"
+      }
+    }
+  },
+  "selector": {
+    "category": {
+      "options": {
+        "any": "Any",
+        "household": "Household product",
+        "food": "Food",
+        "drug": "Medicine or supplement",
+        "medical_device": "Medical device",
+        "cosmetic": "Cosmetic",
+        "pet": "Pet food or animal product"
+      }
+    }
+  },
+  "issues": {
+    "recall_match": {
+      "title": "{item} may be recalled",
+      "fix_flow": {
+        "step": {
+          "confirm": {
+            "title": "{item} may be recalled",
+            "description": "**{title}** ({date})\n\n**Hazard:** {hazard}\n\n**What to do:** {remedy}\n\nCheck the model or lot number against the [official notice]({url}) before acting. Submit to dismiss this recall once you have dealt with it or it does not apply."
+          }
+        },
+        "abort": {
+          "not_loaded": "US Recalls is not running. Try again once it is loaded."
+        }
+      }
+    },
+    "source_unavailable": {
+      "title": "{source} cannot be read",
+      "description": "US Recalls has failed to read {source} several times in a row, so new recalls could be missed. It keeps retrying every hour. If this lasts more than a few days, the agency may have changed its site: check for an update of the integration."
+    }
+  },
+  "services": {
+    "dismiss": {
+      "name": "Dismiss recall",
+      "description": "Hides a recall for the items it currently matches.",
+      "fields": {
+        "recall_id": {
+          "name": "Recall ID",
+          "description": "The recall_id shown in the sensor attributes."
+        }
+      }
+    },
+    "restore": {
+      "name": "Restore recall",
+      "description": "Shows a dismissed recall again.",
+      "fields": {
+        "recall_id": {
+          "name": "Recall ID",
+          "description": "The ID of the dismissed recall."
+        }
+      }
+    },
+    "get_matches": {
+      "name": "Get matches",
+      "description": "Returns every current match, likely and possible."
+    }
+  },
+  "exceptions": {
+    "not_loaded": {
+      "message": "US Recalls is not set up."
+    },
+    "unknown_recall": {
+      "message": "No matching recall with ID {recall_id}."
+    }
+  }
+}

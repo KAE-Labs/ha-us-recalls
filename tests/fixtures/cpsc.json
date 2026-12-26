@@ -1,0 +1,395 @@
+[
+ {
+  "RecallID": 11110,
+  "RecallNumber": "27138",
+  "RecallDate": "2026-12-17T00:00:00",
+  "Description": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+  "URL": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+  "Title": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+  "ConsumerContact": "Arbor Scientific at 800-367.-6695 from 8:30 a.m. to 5 p.m. ET Monday through Friday, by email at helpdesk@arborsci.com or at www.arborsci.com and click “Recall Information” at the top of the page for more information.",
+  "LastPublishDate": "2026-12-17T00:00:00",
+  "Products": [
+   {
+    "Name": "Arbor Scientific Digital Stopwatch Timers and Digital Calipers",
+    "Description": "",
+    "Model": "",
+    "Type": "Timers",
+    "CategoryID": "2174",
+    "NumberOfUnits": "About 2,289"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "None reported"
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Sold Online At:\nArborsci.com from March 2024 through July 2026 for about $9 for the timers and about $35 for the calipers.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "ASI Associate, Inc., dba Arbor Scientific, of Saline, Michigan",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The recalled products violate the mandatory safety standard for consumer products with button cell and coin batteries because the button batteries can be accessed easily by children, posing an ingestion hazard. Additionally, the packaging and product do not have the warnings required under Reese’s Law. When button cell or coin batteries are swallowed, the ingested batteries can cause serious injuries, internal chemical burns and death.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should stop using the products immediately and contact Arbor Scientific for a replacement. Consumers will be asked to email helpdesk@arborsci.com with the subject line “Stopwatch Recall” or “Caliper Recall” and include a photograph showing the product being disposed of in the trash. \n\nNote: Button cell batteries are hazardous. Batteries should be disposed of or recycled by following local hazardous waste procedures."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ {
+  "RecallID": 10311,
+  "RecallNumber": "25338",
+  "RecallDate": "2025-06-12T00:00:00",
+  "Description": "This recall involves Anker PowerCore 10000 power banks with model number A1263. The brand name \"Anker\" is engraved on the front of the product. The model number \"A1263\" and serial number \"SN\" are printed on the bottom. Only model number A1263 power banks sold in the U.S. with qualifying serial numbers are included in the recall. Consumers should check their serial number at https://www.anker.com/product-recalls to determine whether their power bank is included in the recall. Note: Do not throw this recalled lithium-ion battery or device in the trash, in the general recycling stream (e.g., street-level or curbside recycling bins), or in used battery recycling boxes found at various retail and home improvement stores. Recalled lithium-ion batteries must be disposed of differently than other batteries, because they present a greater risk of fire. Your municipal household hazardous waste (HHW) collection center may accept this recalled lithium-ion battery or device for disposal. Before taking your battery or device to a HHW collection center, contact it ahead of time and ask whether it accepts recalled lithium-ion batteries. If it does not, contact your municipality for further guidance.",
+  "URL": "https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations",
+  "Title": "More than One Million Anker Power Banks Recalled Due to Fire and Burn Hazards; Manufactured by Anker Innovations",
+  "ConsumerContact": "Anker toll-free at 800-988-7973 from 6 a.m. to 5 p.m. PT Monday through Friday, email at support@anker.com, or online at https://support.anker.com/s/emailcontactus. A Live Chat function is also available at https://support.anker.com/s/contact-us, or go to https://www.anker.com/product-recalls or www.anker.com and click on \"Product Recalls\" at the top of the page for more information.",
+  "LastPublishDate": "2025-06-12T00:00:00",
+  "Products": [
+   {
+    "Name": "Anker PowerCore 10000 power banks (model A1263 only)",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 1,158,000"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "Anker has received 19 reports of fires and explosions. This includes two reports of minor burn injuries not requiring medical attention and 11 reports of property damage totaling over $60,700."
+   }
+  ],
+  "Manufacturers": [
+   {
+    "Name": "Anker Innovations Limited, of China",
+    "CompanyID": ""
+   }
+  ],
+  "Retailers": [
+   {
+    "Name": "Online at Anker, Amazon, Newegg and Ebay from June 2016 through December 2022 for about $27.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The lithium-ion battery in the power bank can overheat, posing fire and burn hazards to consumers.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop using the recalled power banks and contact Anker Innovations for instructions on receiving a free replacement power bank. Visit https://www.anker.com/product-recalls to register for the recall. To receive a replacement, consumers will be required to submit a photo of their recalled power bank showing the model number, serial number, their name, the date of the photograph, and the word \"recalled\" written on the power bank in permanent marker. A purchase receipt will be requested but will not be required to participate in the recall. Consumers will also be required to confirm disposal of the power bank in accordance with applicable laws and regulations before receiving a replacement."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Replace"
+   }
+  ]
+ },
+ {
+  "RecallID": 9621,
+  "RecallNumber": "23201",
+  "RecallDate": "2023-05-11T00:00:00",
+  "Description": "This recall involves Peloton Bikes with model number PL01. The Peloton Bike measures 4 ft. long x 2 ft. wide, and has an adjustable seat, handlebar, and screen, which tilts up and down to accommodate different heights. The Peloton name and the model number are displayed on the inside front fork, near the flywheel.",
+  "URL": "https://www.cpsc.gov/Recalls/2023/Peloton-Recalls-Two-Million-Exercise-Bikes-Due-to-Fall-and-Injury-Hazards",
+  "Title": "Peloton Recalls Two Million Exercise Bikes Due to Fall and Injury Hazards",
+  "ConsumerContact": "Peloton toll-free at 866-679-9129 from 6 a.m. to 12 a.m. ET, 7 days a week or online at https://support.onepeloton.com/hc/en-us/articles/360060446032-Peloton-Recalls-Tread-And-Tread-Full-Details-Here or at www.onepeloton.com and click on Product Recalls at the bottom of the page for information on how to request the free seat post and instructions for installation.",
+  "LastPublishDate": "2023-05-11T00:00:00",
+  "Products": [
+   {
+    "Name": "Peloton Bikes Model PL01",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 2.2 million"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "Peloton has received 35 reports of the seat post breaking and detaching from the bike during use, including 13 reports of injuries including a fractured wrist, lacerations and bruises due to falling from the bike."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Peloton and Dick's Sporting Goods stores nationwide and online at Onepeloton.com, Amazon.com and Dicksportinggoods.com from January 2018 through May 2023 for about $1,400.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [
+   {
+    "Name": "Peloton Interactive Inc., of New York",
+    "CompanyID": ""
+   }
+  ],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Taiwan"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The bike's seat post assembly can break during use, posing fall and injury hazards to the user.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop using the recalled exercise bikes and contact Peloton for a free repair. Peloton is offering consumers a free seat post that can be self-installed."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ {
+  "RecallID": 9486,
+  "RecallNumber": "23080",
+  "RecallDate": "2022-12-22T00:00:00",
+  "Description": "This recall involves several models of Samsung's top-load washers with super speed wash. The washers were sold in white, black, champagne, and ivory colors and include model series WA49B, WA50B, WA51A, WA52A, WA54A, and WA55A. The model and serial numbers are found on the washer's label attached to the inside of the top lid. An additional label is located on the rear of the washer. The following model and serial number ranges are included in the recall: Model Number Serial Number Range WA49B5105AV/US 01J457BT700001W through 01J457BTB00111H WA49B5105AW/US 01J557BT700001J through 01J557BT700010D WA49B5205AW/US 01HH57BT300006X through 01HH57BTB00932W WA50B5100AV/US 01J257BT70001B through 01J257BTB01232B WA50B5100AW/US 01J357BT770001L through 01J357BT700010F WA51A5505AC/US 01HA57BR700003P through 01HA57BTB00346F WA51A5505AV/US 01H257BR600003R through 01H257BTB02018L WA51A5505AW/US 01GY57BR600026P through 01GY57BTB00269W WA52A5500AC/US 01HB57BR700003Y through 01HB57BTB02968X WA52A5500AV/US 01H357BR600006A through 01H357BTB01820Y WA52A5500AW/US 01H457BR600003X through 01H457BTB01503Y WA54A7305AV/US 01H557BR600003P through 01H557BR800650T WA55A7300AE/US 01H057BR600001H through 01H057BTB05872Z WA55A7700AV/US 01H157BR600151Z through 01H157ZT700005K",
+  "URL": "https://www.cpsc.gov/Recalls/2023/Samsung-Recalls-Top-Load-Washing-Machines-Due-to-Fire-Hazard-Software-Repair-Available",
+  "Title": "Samsung Recalls Top-Load Washing Machines Due to Fire Hazard; Software Repair Available",
+  "ConsumerContact": "Samsung at http://www.samsung.com and http://www.samsung.com/us/support/tlw-sw-update or by phone toll-free at 833-916-4555 from 8 a.m. to 12 a.m. ET daily.",
+  "LastPublishDate": "2022-12-22T00:00:00",
+  "Products": [
+   {
+    "Name": "Samsung Top-Load Washing Machines",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 663,500"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "Samsung has received 51 reports of smoking, melting, overheating or fire involving the washers; 10 of which resulted in property damage. Three consumers have reported injuries due to smoke inhalation."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Best Buy, Costco, The Home Depot, Lowe's and other appliance stores nationwide and online at Samsung.com from June 2021 through December 2022 for between $900 and $1,500.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [],
+  "Distributors": [
+   {
+    "Name": "Samsung Electronics America Inc., of Ridgefield Park, New Jersey",
+    "CompanyID": ""
+   }
+  ],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "United States"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The washing machines can short-circuit and overheat, posing a fire hazard.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately check whether their washer's software has been updated to prevent the hazard; and, if not, consumers should immediately stop using the washer until the software is updated. Instructions on how to check whether a washer's software has been updated can be found here https://www.samsung.com/us/support/tlw-sw-update. All Wi-Fi equipped washers that are plugged into a power source and actively connected to the internet will automatically download the free software repair over-the-air when they are connected to the internet. Consumers who have not connected their Wi-Fi equipped washer to the internet should contact Samsung for instructions on how to download the software repair. Consumers whose washer does not have Wi-Fi capability or who otherwise wish to receive a free software repair without connecting to the internet, should immediately stop using the washer and contact Samsung directly for a free dongle to plug in and download the free software repair."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ {
+  "RecallID": 9368,
+  "RecallNumber": "22196",
+  "RecallDate": "2022-08-04T00:00:00",
+  "Description": "This recall involves DeWALT Models DWS779, DWS780 and DHS790 Miter Saws. The saws have a yellow body with black accents and the DeWALT logo. The model number is printed on the saw's nameplate. Only saws with date codes 2019 04 through 2022 04 are affected. For the DWS779 and DWS780 models the date codes are marked on the black plastic motor end cap adjacent to the name plate. For the DHS790 model, the date code is marked on the outside of the plastic yellow housing adjacent to the batteries. Only saws without a green dot on the name plate or a black dot on the arm of the saw are included in this recall.",
+  "URL": "https://www.cpsc.gov/Recalls/2022/DeWALT-Recalls-Nearly-1-4-Million-Miter-Saws-Due-to-Injury-and-Laceration-Hazards",
+  "Title": "DeWALT Recalls Nearly 1.4 Million Miter Saws Due to Injury and Laceration Hazards",
+  "ConsumerContact": "DeWALT at 800-990-6421 from 8 a.m. to 6 p.m. ET Monday through Friday or online at https://www.dewalt.com/miter-saw-recall or at www.dewalt.com and click on Support then Safety Notices and Recalls for more information.",
+  "LastPublishDate": "2022-08-04T00:00:00",
+  "Products": [
+   {
+    "Name": "DeWALT 12-inch Sliding Compound Miter Saws",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 1,364,000 (In addition, about 118,600 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "DeWALT has received 571 reports of the rear safety guard assembly or components breaking or detaching, including nine reports of laceration injuries."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Lowe's stores, The Home Depot and hardware stores nationwide, and online at Amazon.com, Lowes.com and other websites from April 2019 through May 2022 for between $600 and $820.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "DeWALT Industrial Tool Company, of Towson, Maryland",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "Taiwan"
+   },
+   {
+    "Country": "Mexico"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The miter saw's rear safety guard can break or detach, posing an injury hazard due to projectiles that can strike the user and bystanders and a laceration hazard to the user who could come into direct contact with the saw blade.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop using the recalled miter saws and contact DeWALT for details on how to receive a free repair kit or to take their saw to a DeWALT service center for a free repair. DeWALT is directly contacting all known purchasers."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "Repair"
+   }
+  ]
+ },
+ {
+  "RecallID": 8940,
+  "RecallNumber": "21028",
+  "RecallDate": "2020-11-10T00:00:00",
+  "Description": "This recall involves Ring Video Doorbell (2nd Generation), model number 5UM5E5 smart doorbell cameras. The video doorbells have a blue ring at the front and come in two colors: \"satin nickel\" (black and silver) and \"venetian bronze\" (black and bronze). They were sold with a mounting bracket and a USB charging cable. The two-way audio doorbell can be hardwired or battery-powered and supports night vision. The Ring logo is printed on the bottom front of the doorbell and the model and S/N are on a label on the back of the doorbell and the outer packaging. Consumers can determine if their doorbell is included in this recall by entering the doorbell's serial number at http://support.ring.com/ring-2nd-gen-recall. Only Ring Video Doorbell (2nd Generation) models with certain serial numbers are included.",
+  "URL": "https://www.cpsc.gov/Recalls/2021/Ring-Recalls-Video-Doorbells-2nd-Generation-Due-to-Fire-Hazard",
+  "Title": "Ring Recalls Video Doorbells (2nd Generation) Due to Fire Hazard",
+  "ConsumerContact": "Ring at 800-656-1918 from 5 a.m. to 9 p.m. PT, seven days a week, or at www.Ring.com and click on Help then on Installation Services for more information.",
+  "LastPublishDate": "2020-11-10T00:00:00",
+  "Products": [
+   {
+    "Name": "Ring Video Doorbells (2nd Generation)",
+    "Description": "",
+    "Model": "",
+    "Type": "",
+    "CategoryID": "",
+    "NumberOfUnits": "About 350,000 (In addition, about 8,700 were sold in Canada)"
+   }
+  ],
+  "Inconjunctions": [],
+  "Images": [],
+  "Injuries": [
+   {
+    "Name": "Ring has received 85 incident reports of incorrect doorbell screws installed with 23 of those doorbells igniting, resulting in minor property damage. The firm has received eight reports of minor burns."
+   }
+  ],
+  "Manufacturers": [],
+  "Retailers": [
+   {
+    "Name": "Electronics and home goods stores nationwide and online at Amazon.com and Ring.com from June 2020 through October 2020 for approximately $100.",
+    "CompanyID": ""
+   }
+  ],
+  "Importers": [
+   {
+    "Name": "Ring LLC, of Santa Monica, Calif.",
+    "CompanyID": ""
+   }
+  ],
+  "Distributors": [],
+  "SoldAtLabel": null,
+  "ManufacturerCountries": [
+   {
+    "Country": "China"
+   }
+  ],
+  "ProductUPCs": [],
+  "Hazards": [
+   {
+    "Name": "The video doorbell's battery can overheat when the incorrect screws are used for installation, posing fire and burn hazards.",
+    "HazardType": "",
+    "HazardTypeID": ""
+   }
+  ],
+  "Remedies": [
+   {
+    "Name": "Consumers should immediately stop installing the recalled video doorbells and contact Ring for revised installation instructions or download them here. Consumers can check if their video doorbell is part of this recall through Ring's website or app."
+   }
+  ],
+  "RemedyOptions": [
+   {
+    "Option": "New Instructions"
+   }
+  ]
+ }
+]

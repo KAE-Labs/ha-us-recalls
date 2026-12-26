@@ -1,0 +1,15 @@
+dismiss:
+  fields:
+    recall_id:
+      required: true
+      example: "cpsc:25123"
+      selector:
+        text:
+restore:
+  fields:
+    recall_id:
+      required: true
+      example: "cpsc:25123"
+      selector:
+        text:
+get_matches:
